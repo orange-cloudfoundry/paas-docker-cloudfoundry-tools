@@ -1,4 +1,4 @@
-FROM elpaasoci/bosh-cli-v2:latest
+FROM elpaasoci/bosh-cli-v2:latest@sha256:ab9efc42d16ef88563b1fdaf3c6d01773984288096f497e915465ae07661fda9
 
 # we use libc6 instead of libc6-compat as we do not use alpine base image
 ENV CF_PACKAGES="unzip curl openssl ca-certificates git libc6 bash jq gettext make"
