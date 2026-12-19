@@ -1,4 +1,4 @@
-FROM ruby:3.4-alpine3.22
+FROM ruby:3.4-alpine3.22@sha256:2f1913c4f4880a5d3f6d0b314029153989f35b72b88591495089ebfb6ca86252
 
 ENV PACKAGES="unzip curl openssl ca-certificates git libc6-compat bash jq gettext make"
 # renovate: datasource=github-releases depName=cloudfoundry/cli
