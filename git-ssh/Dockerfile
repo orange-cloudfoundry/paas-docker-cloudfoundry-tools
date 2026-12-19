@@ -1,4 +1,4 @@
-FROM ghcr.io/alphagov/paas/alpine:main
+FROM ghcr.io/alphagov/paas/alpine:main@sha256:55fc7912fbae457869c655ca3c5608f7ef0b7d5e826327aa551efb58289a2a94
 
 RUN apk add --no-cache \
         git~2 \
